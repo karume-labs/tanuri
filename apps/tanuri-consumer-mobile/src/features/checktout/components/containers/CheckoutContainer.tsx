@@ -25,21 +25,34 @@ const CheckoutContainer = () => {
 
       setTimeout(() => {
         setLoading(false);
-        toast({
-          title: "Order Placed",
-          description: "Your order has been placed successfully.",
-          variant: "success",
-        });
-        router.push("/orders");
+        // toast({
+        //   title: "Order Placed",
+        //   description: "Your order has been placed successfully.",
+        //   variant: "success",
+        // });
+        router.push("/order-complete");
         clearCart();
       }, 600);
     } else if (value === "mpesa") {
       // Implement mpesa checkout logic here
-      toast({
-        title: "Mpesa Payment Coming Soon",
-        description: "Mpesa payment is coming soon",
-        variant: "warning",
-      });
+      //
+      setLoading(true);
+
+      setTimeout(() => {
+        setLoading(false);
+        // toast({
+        //   title: "Order Placed",
+        //   description: "Your order has been placed successfully.",
+        //   variant: "success",
+        // });
+        router.push("/order-complete");
+        clearCart();
+      }, 600);
+      // toast({
+      //   title: "Mpesa Payment Coming Soon",
+      //   description: "Mpesa payment is coming soon",
+      //   variant: "warning",
+      // });
     }
   };
 

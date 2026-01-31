@@ -72,6 +72,10 @@ const RootLayout = () => {
                   options={{ headerShown: false }}
                 />
                 <Stack.Screen
+                  name="(screens)/(protected)/order-complete"
+                  options={{ headerShown: false }}
+                />
+                <Stack.Screen
                   name="(screens)/(protected)/edit-profile"
                   options={{ headerShown: false }}
                 />

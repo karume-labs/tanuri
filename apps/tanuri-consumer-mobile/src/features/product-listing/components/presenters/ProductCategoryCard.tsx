@@ -30,9 +30,9 @@ const ProductCategoryCard: React.FC<ProductCategoryCardProps> = ({
     >
       <Card
         style={{
-          borderRadius: "100%",
-          width: 77,
-          height: 77,
+          // borderRadius: "100%",
+          width: 100,
+          height: 70,
         }}
       >
         <CardContent style={styles.cardContentStyle}>
@@ -47,9 +47,10 @@ const ProductCategoryCard: React.FC<ProductCategoryCardProps> = ({
             numberOfLines={2}
             ellipsizeMode="tail"
             style={[
-              textStyles.smMedium,
+              // textStyles.smMedium,
               {
                 textAlign: "center",
+                fontSize: 10,
               },
             ]}
           >

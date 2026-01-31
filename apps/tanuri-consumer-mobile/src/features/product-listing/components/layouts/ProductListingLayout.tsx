@@ -17,6 +17,8 @@ const ProductListingLayout = () => {
     defaultVariant: item.variants[0],
   }));
 
+  console.log(products?.[0].defaultVariant.images);
+
   return (
     <FlashList
       numColumns={2}

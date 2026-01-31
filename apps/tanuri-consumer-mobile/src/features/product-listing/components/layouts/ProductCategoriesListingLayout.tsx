@@ -20,7 +20,8 @@ const ProductCategoriesListingLayout = () => {
     <FlashList
       horizontal={true}
       style={{ height: 80 }}
-      ItemSeparatorComponent={() => <View style={{ width: 12 }} />}
+      contentContainerStyle={{ display: "flex" }}
+      ItemSeparatorComponent={() => <View style={{ width: 40 }} />}
       ListEmptyComponent={
         isPending ? (
           <Spinner />

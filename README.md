@@ -88,13 +88,8 @@ Crafts intuitive and reliable mobile applications with a strong focus on perform
 - [LinkedIn](https://www.linkedin.com/in/ngure1/)
 - [Website](https://ngure1.vercel.app/)
 
-## License and Copyright
+## License
 
-© 2025 Tanuri Contributors (Emanuel Limisi, Daniel Karume, Joseph Ngure)
+Copyright (c) 2026 karume-labs.
 
-This project is **free to use, modify, and distribute** for personal, educational, and non-commercial purposes.
-
-Commercial use is **permitted only under the condition** that the original contributors are **fairly compensated** or have provided **explicit written consent**.  
-If you build a product or service that generates revenue based on Tanuri’s source code or ideas, please reach out to the contributors to arrange appropriate credit and compensation.
-
-By using this codebase, you agree to these terms.
+This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). See the [LICENSE](LICENSE) file for the full terms, including the restriction on AI training.
